@@ -32,6 +32,9 @@ service or a relay server.
 
 **No account. No cloud. No relay.**
 
+> **v0.2.2** fixes the selected-state highlight in the Calls screen's Recent / Contacts switch. No
+> protocol change: earlier compatible phone and desktop builds continue to pair and communicate.
+
 > **v0.2.1** is a visual pass, not a behaviour change. Android's dividers, outlined fields and
 > focus rings were drawn at 1.3–1.7:1 against the surface, so they were effectively invisible;
 > they now clear the 3:1 minimum. The desktop's main column also stops stretching to the full
@@ -85,7 +88,7 @@ discovery. See [docs/PROTOCOL.md](docs/PROTOCOL.md) for the handshake, frames an
 2. **Phone:** install `linkphone-android.apk` (allow “install unknown apps”). A fresh install opens
    a three-step intro: what LinkPhone is, why each permission is needed, and pairing. You can skip
    it and set everything up later on the main screen.
-3. **PC:** run `LinkPhone.Setup.0.2.1.exe`. The installer is unsigned, so SmartScreen requires
+3. **PC:** run `LinkPhone.Setup.0.2.2.exe`. The installer is unsigned, so SmartScreen requires
    **More info → Run anyway**. It also adds **Send to → LinkPhone** to Explorer; Windows 11 may keep
    it under **Show more options**.
 4. **Pair:** on the PC, expand **Scan QR code instead** in the sidebar. On the phone, tap **Scan QR**

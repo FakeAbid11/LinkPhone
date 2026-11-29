@@ -801,6 +801,11 @@ and by a contrast measurement rather than by a test.
   The grid gains columns rather than stretching its tiles, and the camera stage stays 16:9.
 * ✅ Desktop: the vertical scrollbar stays against the window edge, not inset with the content.
 
+## 33. Calls selection highlight (v0.2.2)
+
+* ✅ Open **Calls** and switch between **Recent** and **Contacts** → the selected option uses the
+  same visible selected styling as the other segmented controls.
+
 ## Debugging
 
 ```powershell
