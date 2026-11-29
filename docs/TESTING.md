@@ -803,8 +803,8 @@ and by a contrast measurement rather than by a test.
 
 ## 33. Calls selection highlight (v0.2.2)
 
-* ✅ Open **Calls** and switch between **Recent** and **Contacts** → the selected option uses the
-  same visible selected styling as the other segmented controls.
+* Verify in the desktop app: open **Calls** and switch between **Recent** and **Contacts**; the
+  selected option should use the same visible styling as the other segmented controls.
 
 ## Debugging
 
