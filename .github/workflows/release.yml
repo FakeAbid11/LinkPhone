@@ -133,31 +133,17 @@ jobs:
 
             ## What's new in ${{ steps.version.outputs.version }}
 
-            A visual pass on both apps. Nothing about pairing, mirroring or calling changed, so an
-            earlier build pairs and talks in both directions with this one.
+            Fix the selected-state highlight in the Calls screen's Recent / Contacts switch. The
+            selected option now uses the shared segmented-control styling, matching the other views.
 
-            Android's dividers, outlined fields, focus rings and card edges were drawn almost
-            invisible: the stroke colours measured 1.31:1 and 1.65:1 against the card surface, where
-            the minimum for a UI boundary is 3:1. They now measure 3.78:1 and 4.24:1, so the shape of
-            a field is visible before you tap it.
-
-            * **Visible boundaries on Android** — outlined fields, focus rings and card edges now
-              clear the 3:1 minimum instead of rendering as nothing
-            * **The offline device dot** is faint but no longer invisible
-            * **A reading width on the PC** — the notification list, message threads and settings
-              stop stretching across a 1440p or 4K window and centre in the column instead
-            * **Photos and Camera still use the full width** — the grid gains columns instead of
-              stretching its tiles, and the camera stage stays 16:9
-
-            No phone-side behaviour changed, but the colours live in the Android build, so install
-            the new APK to get them.
+            No protocol or Android behavior changed. Earlier compatible phone and desktop builds
+            continue to pair and communicate with this release.
 
             ## The previous release
 
-            0.2.0 made the **Phone speaker** button honest. Android reserves call routing for the
-            **default phone app**, so the button used to do nothing on a mobile call and say nothing
-            about it. It now explains why, and the phone offers the role only when you ask for it.
-            Dialing, answering, declining and hanging up need no role.
+            0.2.1 improved Android contrast and constrained the desktop reading width. Android
+            dividers, fields and focus indicators became easier to see, while desktop text views
+            stopped stretching across very wide windows. Photos and Camera retain their full width.
 
             ## Features
 

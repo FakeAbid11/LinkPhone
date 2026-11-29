@@ -266,7 +266,7 @@ export function CallsPanel({
               type="button"
               role="tab"
               aria-selected={sideView === 'recent'}
-              className={sideView === 'recent' ? 'active' : ''}
+              className={sideView === 'recent' ? 'segmented-active' : ''}
               onClick={() => setSideView('recent')}
             >
               Recent
@@ -275,7 +275,7 @@ export function CallsPanel({
               type="button"
               role="tab"
               aria-selected={sideView === 'contacts'}
-              className={sideView === 'contacts' ? 'active' : ''}
+              className={sideView === 'contacts' ? 'segmented-active' : ''}
               onClick={() => setSideView('contacts')}
             >
               Contacts
